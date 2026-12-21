@@ -1,4 +1,4 @@
-# Hero Palmira · SUMOTO S.A.
+# Hero · SUMOTO S.A.
 
 Sitio web del concesionario Hero de Palmira (Valle del Cauca), en **React 18 + Vite + React Router**.
 Cada opción del menú es una pestaña (ruta) independiente; no es una página larga.
