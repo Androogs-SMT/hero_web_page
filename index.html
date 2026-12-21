@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0d0f" />
+    <meta name="description" content="Concesionario autorizado Hero en Palmira, Valle del Cauca. Motos de trabajo, urbanas, doble propósito y scooter. Financiación, taller y repuestos originales." />
+    <title>HERO | SUMOTO S.A. - VALLE</title>
+    <link rel="icon" type="image/svg+xml" href="/brand/mini_logo.png" />
+  </head>
+  <body>
+    <div id="root">
+      <!-- Splash mientras se cargan tarifario y sesión (desaparece al montar React) -->
+      <div style="min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;background:#fff">
+        <div style="display:flex;align-items:center;gap:12px">
+          <img src="/brand/hero_logo.png" alt="Hero" style="height:44px;width:auto">
+          <span style="width:1px;height:32px;background:#e2e3e6"></span>
+          <img src="/brand/sumoto_logo.png" alt="SUMOTO S.A." style="height:14px;width:auto">
+        </div>
+        <span style="width:120px;height:3px;background:#eeeef0;border-radius:99px;overflow:hidden;display:block">
+          <span style="display:block;width:40%;height:100%;background:#e4002b;animation:splash-carga 1s infinite"></span>
+        </span>
+      </div>
+      <style>@keyframes splash-carga{0%{transform:translateX(-120%)}100%{transform:translateX(320%)}}</style>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
